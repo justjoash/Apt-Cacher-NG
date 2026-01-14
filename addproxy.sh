@@ -8,3 +8,4 @@ echo -n "DIRECT"
 fi
 EOF
 chmod +x /usr/local/bin/apt-proxy-detect.sh
+echo "proxy added successfully!"
